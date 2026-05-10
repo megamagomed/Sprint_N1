@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","131","Проверка создания обьявления","test","2026-05-10","passed","2026-05-10","TestCreateAd","test_create_ad","",""
+"","407","Проверка редактирования объявления","test","2026-05-10","passed","2026-05-10","TestEditAd","test_edit_ad","",""
+"","202","Проверка невозможности регистрации с дублирующимся email","test","2026-05-10","passed","2026-05-10","TestRegistration","test_registration","",""
+"","142","Проверка удаления объявления","test","2026-05-10","passed","2026-05-10","TestDeleteAd","test_delete_ad","",""
+"","669","Проверка регистрации нового пользователя","test","2026-05-10","passed","2026-05-10","TestRegistration","test_registration","",""
+"","134","Проверка авторизация пользователя","test","2026-05-10","passed","2026-05-10","TestAuthorization","test_authorization","",""
+"","286","Проверка редактирования объявления, созданного не тем пользователем, под токеном которого производится редактирование","test","2026-05-10","passed","2026-05-10","TestEditAd","test_edit_ad","",""
